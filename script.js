@@ -30,7 +30,8 @@
       "hero.summary": "Soy Gabriel Navarro Bazay, Leader Técnico y Scrum Master con más de veinte años en el desarrollo de software. He liderado equipos técnicos, definido arquitecturas y gestionado soluciones cloud; en mi último puesto, como Solution Manager, coordiné equipos entre Francia e Italia. Trabajo con foco en la calidad, la mejora continua y el desarrollo de las personas.",
       "hero.ctaContact": "Contactar",
       "hero.ctaCv": "Descargar CV",
-      "hero.ctaCvNote": "PDF · FR",
+      "hero.ctaCvNote": "PDF · ES",
+      "hero.ctaCvHref": "assets/cv-gabriel-navarro-es.pdf",
       "hero.photoAlt": "Gabriel Navarro Bazay sonriendo al aire libre, con gorra, frente a un lago y montañas",
 
       "profile.label": "Perfil",
@@ -117,7 +118,8 @@
       "hero.summary": "I am Gabriel Navarro Bazay, a Technical Lead and Scrum Master with over twenty years in software development. I have led technical teams, defined architectures and managed cloud solutions; in my most recent role, as Solution Manager, I coordinated teams across France and Italy. I work with a strong focus on quality, continuous improvement and people development.",
       "hero.ctaContact": "Get in touch",
       "hero.ctaCv": "Download CV",
-      "hero.ctaCvNote": "PDF · FR",
+      "hero.ctaCvNote": "PDF · EN",
+      "hero.ctaCvHref": "assets/cv-gabriel-navarro-en.pdf",
       "hero.photoAlt": "Gabriel Navarro Bazay smiling outdoors, wearing a cap, with a lake and mountains behind him",
 
       "profile.label": "Profile",
@@ -205,6 +207,7 @@
       "hero.ctaContact": "Me contacter",
       "hero.ctaCv": "Télécharger le CV",
       "hero.ctaCvNote": "PDF · FR",
+      "hero.ctaCvHref": "assets/cv-gabriel-navarro-fr.pdf",
       "hero.photoAlt": "Gabriel Navarro Bazay souriant en plein air, casquette sur la tête, devant un lac et des montagnes",
 
       "profile.label": "Profil",
