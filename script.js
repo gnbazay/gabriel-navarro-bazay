@@ -74,8 +74,8 @@
       "exp.job7.text": "Seis años de desarrollo en España: aplicaciones de gestión a medida en Java y MySQL diseñadas sobre los patrones MVC y DAO, un módulo de contabilidad para un ERP, y desarrollo web con JSF e Hibernate para la Agencia de Innovación y Desarrollo de Andalucía.",
 
       "edu.label": "Formación",
-      "edu.title": "Formación y certificaciones",
-      "edu.cert": "Certificación",
+      "edu.title": "Formación y cursos",
+      "edu.course": "Curso · Coursera",
       "edu.degree": "Ingeniero Técnico en Informática de Gestión",
       "edu.vocational": "Desarrollo de Aplicaciones Informáticas",
 
@@ -162,8 +162,8 @@
       "exp.job7.text": "Six years of development in Spain: bespoke management applications in Java and MySQL designed around the MVC and DAO patterns, an accounting module for an ERP, and web development with JSF and Hibernate for the Andalusian Innovation and Development Agency.",
 
       "edu.label": "Education",
-      "edu.title": "Education & certifications",
-      "edu.cert": "Certification",
+      "edu.title": "Education & courses",
+      "edu.course": "Course · Coursera",
       "edu.degree": "Technical Engineer in Management Information Systems",
       "edu.vocational": "Computer Applications Development",
 
@@ -250,8 +250,8 @@
       "exp.job7.text": "Six ans de développement en Espagne : applications de gestion sur mesure en Java et MySQL conçues selon les modèles MVC et DAO, un module de comptabilité pour un ERP, et du développement web avec JSF et Hibernate pour l'Agence d'Innovation et de Développement d'Andalousie.",
 
       "edu.label": "Formation",
-      "edu.title": "Formation et certifications",
-      "edu.cert": "Certification",
+      "edu.title": "Formation et cours",
+      "edu.course": "Cours · Coursera",
       "edu.degree": "Ingénieur Technique en Informatique de Gestion",
       "edu.vocational": "Développement d'Applications Informatiques",
 
